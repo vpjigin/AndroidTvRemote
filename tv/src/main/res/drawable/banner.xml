@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder TV launcher banner (320x180). Replace with a real image later. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#F5B544" />
+    <size android:width="320dp" android:height="180dp" />
+</shape>
